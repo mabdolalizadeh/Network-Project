@@ -1,0 +1,8 @@
+Create a Secure API Gateway with Rate Limiting
+Goal: Protect backend services using an API gateway.
+Tasks:
+• Deploy API gateway.
+• Implement rate limiting.
+• Test attacks.
+Skills: Reverse proxying, authentication, throttling.
+Deliverables: API security policy.
